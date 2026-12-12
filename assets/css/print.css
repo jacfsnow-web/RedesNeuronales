@@ -1,0 +1,12 @@
+@media print {
+    .no-print, .navbar, .sidebar, .btn, .breadcrumb, .pagination, .alert, form, .badge-notification { display: none !important; }
+    body { background: white !important; color: #000 !important; }
+    .card, .table-card, .chart-container, .stat-card { box-shadow: none !important; border: 1px solid #ddd !important; }
+    .welcome-card { background: #f8f9fa !important; color: #000 !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    table { width: 100% !important; border-collapse: collapse; }
+    th, td { border: 1px solid #ddd !important; padding: 8px; }
+    thead { background: #f0f0f0 !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    a { text-decoration: none; color: #000; }
+    .page-break { page-break-before: always; }
+    tr { page-break-inside: avoid; }
+}
